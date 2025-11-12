@@ -1,0 +1,79 @@
+.repair-request-form {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  margin-bottom: 2rem;
+}
+
+.repair-request-form h3 {
+  margin-bottom: 1.5rem;
+  color: #333;
+  font-size: 1.5rem;
+}
+
+.repair-request-form .form-group {
+  margin-bottom: 1.5rem;
+}
+
+.repair-request-form .form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #555;
+  font-weight: 500;
+}
+
+.repair-request-form .form-group input,
+.repair-request-form .form-group select,
+.repair-request-form .form-group textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: border-color 0.3s;
+}
+
+.repair-request-form .form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.repair-request-form .form-group input:focus,
+.repair-request-form .form-group select:focus,
+.repair-request-form .form-group textarea:focus {
+  outline: none;
+  border-color: #007aff;
+}
+
+.repair-request-form .form-group input:disabled,
+.repair-request-form .form-group select:disabled,
+.repair-request-form .form-group textarea:disabled {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+}
+
+.repair-request-form .btn-primary {
+  width: 100%;
+  padding: 0.875rem;
+  background: linear-gradient(135deg, #007aff 0%, #0051d5 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.repair-request-form .btn-primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 122, 255, 0.3);
+}
+
+.repair-request-form .btn-primary:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
