@@ -1,2 +1,2 @@
 ## DEMO
-[DEMO LINK](https://apple-center.vercel.app)
+[DEMO LINK](https://qualification-work.vercel.app)
